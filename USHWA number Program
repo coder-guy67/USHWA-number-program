@@ -1,0 +1,30 @@
+import java.util.Scanner;
+class USHWA 
+{
+    public static void main(String args[])
+    {
+       System.out.println('\u000c');
+       Scanner sc=new Scanner(System.in);
+       System.out.println("Enter the number");
+       int n=sc.nextInt();
+       int p=0;
+       int digit=0;int sq=0;int sum1=0;int sum2=0;
+       int lastDigit=n%10;
+       while(n>0)  
+       {
+           digit=n%10;
+           sum1=sum1+digit;
+           n/=10;
+       }
+       int firstDigit=digit;
+       sum2=(firstDigit+lastDigit)*2;
+       if(sum1==sum2)
+       {
+           System.out.println("USHWA number");
+       }
+       else
+       {
+           System.out.println("Not an USHWA number");
+       }
+    }
+}
